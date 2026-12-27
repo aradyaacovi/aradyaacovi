@@ -1,4 +1,4 @@
-<a href="https://aradyaacovi.github.io"><img src="images/banner.png" width="100%" alt="I find where a process gets stuck and build something small that helps."></a>
+# Hi, I'm Arad
 
 I'm a third-year Industrial Engineering & Management student at Ben-Gurion University, in the Atidim excellence program. I'm also an analyst at Cactus Capital, the university's student venture fund, where I mentor early-stage startups on their way to the investment committee.
 
